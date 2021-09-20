@@ -4,8 +4,9 @@
 
 1. _foss_: free and open source packages
 2. _freeware_: free-to-use but not open source packages
-3. _trial_: closed-source, commercial packages that eventually require a license
-4. _licensed_: closed-source, commercial packages that are free to download, but require a license to function -- even the first time
+3. _freemium_: free-to-use but has features that you have to pay for
+4. _trial_: closed-source, commercial packages that eventually require a license
+5. _licensed_: closed-source, commercial packages that are free to download, but require a license to function -- even the first time
 
 ##### 2. **Classification tags**: At least one of these are highly recommended.
 
